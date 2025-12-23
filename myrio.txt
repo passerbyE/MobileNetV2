@@ -1,0 +1,20 @@
+sudo chmod a+r /etc/opkg
+sudo chmod a+w /etc/opkg
+sudo chmod a+x /etc/opkg
+
+先更改opkg網址
+改成("\etc\opkg\base-feeds.conf")
+src/gz uri-all-0 http://download.ni.com/ni-linux-rt/feeds/2019/arm/all
+src/gz uri-cortexa9-vfpv3-0 http://download.ni.com/ni-linux-rt/feeds/2019/arm/cortexa9-vfpv3
+src/gz uri-xilinx-zynq-0 http://download.ni.com/ni-linux-rt/feeds/2019/arm/xilinx-zynq
+
+opkg update
+
+opkg install python3
+
+opkg install python3-numpy
+W
+opkg install python3-opencv
+
+
+http://172.22.11.2/files

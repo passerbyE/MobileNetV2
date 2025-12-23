@@ -1,0 +1,5 @@
+convert 傳換
+myrio 要丟到mytio 裡面執行
+test np檔電腦端測試
+test_npz npz檔(myrio格式)測試
+train 訓練
